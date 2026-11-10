@@ -2,7 +2,7 @@ import React from "react";
 
 const Newsletter = () => {
     return (
-        <section className="dark:bg-black py-10 transition-colors duration-300">
+        <section id="offers" className="dark:bg-black py-10 transition-colors duration-300">
             <div className="bg-orange-100 dark:bg-[#1F1D2B] py-16 px-6 lg:px-20 mx-4 lg:mx-16 rounded-3xl">
                 <div className="max-w-2xl mx-auto text-center">
                     <h4 className="text-orange-500 font-semibold uppercase mb-2">

@@ -8,7 +8,7 @@ import img from "../assets/img/Hero.jpg";
 
 const Hero = () => {
     return (
-        <section className="bg-white dark:bg-black text-black dark:text-white min-h-screen flex flex-col-reverse lg:flex-row items-center justify-center md:justify-between px-5 lg:px-14 gap-8 pt-5 md:pt-0 transition-colors duration-300">
+        <section id="home" className="bg-white dark:bg-black text-black dark:text-white min-h-screen flex flex-col-reverse lg:flex-row items-center justify-center md:justify-between px-5 lg:px-14 gap-8 pt-5 md:pt-0 transition-colors duration-300">
             {/* Left Content */}
             <div className="lg:w-1/2 w-full text-center lg:text-left">
                 <div className="inline-flex items-center mb-4 text-orange-400 font-medium">

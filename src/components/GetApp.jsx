@@ -3,7 +3,7 @@ import img from "../assets/img/order.png";
 
 const GetApp = () => {
     return (
-        <section className=" dark:bg-black py-10 transition-colors duration-300">
+        <section id="foods" className=" dark:bg-black py-10 transition-colors duration-300">
             <div className=" bg-orange-100 dark:bg-[#1F1D2B] py-16 px-6 lg:px-20 rounded-3xl mx-4 lg:mx-16">
                 <div className="grid md:grid-cols-2 items-center gap-10">
                     {/* Left Text */}
